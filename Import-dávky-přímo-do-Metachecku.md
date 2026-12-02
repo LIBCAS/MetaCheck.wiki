@@ -1,6 +1,6 @@
 Záložka Importy umožňuje uživateli nahrát data pro zpracování v nástroji Metakat a následně je upravit a uložit.
 
-<img width="1890" height="882" alt="import" src="https://github.com/user-attachments/assets/2e752847-4386-41d2-9bf5-98873631c1ec" />
+<img width="900" alt="import" src="https://github.com/user-attachments/assets/2e752847-4386-41d2-9bf5-98873631c1ec" />
 
 Uživatel vybere složku, v níž jsou data, která chce zpracovat. Poté vybere model, který chce použít:
 * **chapter**– zpracování metadat titulu monografie, kapitol monografie a jednotlivých stran (_Získává bibliografické údaje o knihách a obsah propojený se stranami kapitol. Zároveň rozpoznává čísla a typy stran a odděluje jednotlivé knihy či díly v dávce. Použijte pro jednu samostatnou knihu, několik vzájemně nesouvisejících samostatných knih nebo díly jednoho vícedílného díla. Zachovejte pořadí snímků. Nekombinujte samostatné knihy s díly vícedílného díla, různá vícedílná díla ani knihy s časopisy či novinami. Obsah zpracovává samostatně pro každou knihu či díl. Není určen pro časopisecké obsahy článků a recenzí ani pro získávání údajů o jednotlivých článcích. Zpracování nevyužívá externí službu AI a není spojeno s poplatky za její použití._)
