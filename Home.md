@@ -1,0 +1,1 @@
+Metacheck je aplikace, která umožňuje kontrolovat a upravovat metadata k digitalizovaným dokumentům (monografie a periodika), automaticky extrahovaná systémem Metakat. Umožňuje sledovat stav dávky, otevřít detail objektu, porovnávat původní a editovaná metadata, upravovat hodnoty vybraných polí a pracovat s obrazovými náhledy.
