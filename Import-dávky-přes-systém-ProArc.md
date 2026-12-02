@@ -1,6 +1,6 @@
 Uživatel v ProArcu vybere importní profil MetaCheck Import a u položky MetaKat vybere model podle toho, jaký dokument bude zpracovávat (monografie, periodikum). Popis modelů je k dispozici [[zde|Import dávky přímo do Metachecku]]. V připojeném adresáři vybere příslušný dokument a poté v dialogovém okně záznam z ProArcu, k němuž se následně zpracovaná dávka připojí. 
 
-<img width="1340" height="721" alt="importproarc" src="https://github.com/user-attachments/assets/00a0efb9-e5a4-47b2-8853-1509d27d3180" />
+<img width="70%" alt="importproarc" src="https://github.com/user-attachments/assets/00a0efb9-e5a4-47b2-8853-1509d27d3180" />
 
 
 Tím je dávka prostřednictvím API Metakatu odeslána ke zpracování. Uživatel do ProArcu importuje sken ve formátu TIFF, OCR ve formátu txt a alto.xml soubor, vše pro každou naskenovanou stranu. Do Metakatu ProArc posílá skeny ve formátu JPEG, které předtím vygeneruje. Jsou menší než původní soubory ve formátu TIFF, ale mají stejné rozměry, jsou proto pro posílání mezi různými nástroji vhodnější. 
