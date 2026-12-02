@@ -18,6 +18,3 @@ Uprostřed se nachází metadatový formulář
 a v pravé části je k dispozici náhled aktuální strany. Pokud uživatel označí vyšší metadatovou úroveň než je strana, je možné do náhledu v pravé části připnout jakoukoliv stranu. Například titulní stranu, pokud uživatel potřebuje ověřit bibliografické údaje k titulu monografie (název, autor, datum vydání, nakladatel). 
 
 
-Seznam
-Formulář
-Náhled
