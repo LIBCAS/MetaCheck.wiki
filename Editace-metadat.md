@@ -14,11 +14,9 @@ Strana je v náhledech či seznamu označena barvou s nejnižší hodnotou dův�
 <img width="597" height="525" alt="duveryhodnost" src="https://github.com/user-attachments/assets/f13a4fa8-6bc7-4bf8-9f60-11536b00a8ad" />
 
 
-Prostřední sloupec obsahuje formulář pro zobrazení a úpravy automaticky vytvořených metadat pro objekt označený v levé části. Pro strany obsahuje formulář tato pole: PID, index (pořadí strany v předloze), číslo strany, typ strany, pozice stránky, reprezentativní strana. 
+Prostřední sloupec obsahuje formulář pro zobrazení a úpravy automaticky vytvořených metadat pro objekt, který uživatel označí v levé části. Pro strany obsahuje formulář tato pole: PID, index (pořadí strany v předloze), číslo strany, typ strany, pozice stránky, reprezentativní strana. 
 
-Metadata stran lze měnit také hromadnou úpravou. Možnosti hromadných úprav se zobrazí po označení více stran.
 
-<img width="900" alt="hromadnaeditace" src="https://github.com/user-attachments/assets/7dad611a-2bbc-4a19-8b44-20209236ff21" />
 
 a v pravé části je k dispozici náhled aktuální strany. Pokud uživatel označí vyšší metadatovou úroveň než je strana, je možné do náhledu v pravé části připnout jakoukoliv stranu. Například titulní stranu, pokud uživatel potřebuje ověřit bibliografické údaje k titulu monografie (název, autor, datum vydání, nakladatel). 
 
