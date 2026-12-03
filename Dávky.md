@@ -2,9 +2,3 @@ Obrazovka správy dávek je hlavní stránkou nástroje MetaCheck. Umožňuje sl
 
 <img width="900" alt="davky" src="https://github.com/user-attachments/assets/9f47bb85-88f6-4d5e-a849-21163410e10d" />
 
-Seznam dávek
-Cesta
-Stav
-Vytvořeno
-Upraveno
-Log
