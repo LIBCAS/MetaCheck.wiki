@@ -7,13 +7,16 @@ V levém sloupci jsou náhledy jednotlivých stran, které lze přepnout do podo
 
 <img width="757" alt="seznam" src="https://github.com/user-attachments/assets/5b918704-62e7-4c43-b72f-dc4e3755dec3" />
 
-Strany jsou označeny barvami podle toho, jaká metadata a s jakou důvěryhodností se podařilo nástroji Metakat vyčíst. Roh náhledu strany (případně barva řádku v seznamu) v levé části je označen barvou podle nejnižšího procenta jistoty vyčtený dat. Takže pokud bude mít nějaký údaj jistotu například 65 % a nějaký jiný na stejné straně 85 %, bude taková strana označena v náhledu červeně.
+Strana je v náhledech či seznamu označena barvou s nejnižší hodnotou důvěryhodnosti, kterou má některý z automaticky vyčtených údajů. Pokud tedy například číslo strany je vyčteno s důvěryhodností 95 % (zelená) a typ strany s důvěryhodnosti 65 % (červená), bude strana jako celek označena červeně. Defaultně počítá MetaCheck s údaji z typu strany a čísla strany, ale toto nastavení je možné konfigurovat podle preferencí uživatele konkrétní instance MetaChecku.
 
 <img width="597" height="525" alt="duveryhodnost" src="https://github.com/user-attachments/assets/f13a4fa8-6bc7-4bf8-9f60-11536b00a8ad" />
 
 
-Uprostřed se nachází metadatový formulář 
+Prostřední sloupec obsahuje formulář pro zobrazení a úpravy automaticky vytvořených metadat pro objekt označený v levé části. Pro strany obsahuje formulář tato pole: PID, index (pořadí strany v předloze), číslo strany, typ strany, pozice stránky, reprezentativní strana. 
 
+Metadata stran lze měnit také hromadnou úpravou. Možnosti hromadných úprav se zobrazí po označení více stran.
+
+<img width="900" alt="hromadnaeditace" src="https://github.com/user-attachments/assets/7dad611a-2bbc-4a19-8b44-20209236ff21" />
 
 a v pravé části je k dispozici náhled aktuální strany. Pokud uživatel označí vyšší metadatovou úroveň než je strana, je možné do náhledu v pravé části připnout jakoukoliv stranu. Například titulní stranu, pokud uživatel potřebuje ověřit bibliografické údaje k titulu monografie (název, autor, datum vydání, nakladatel). 
 
