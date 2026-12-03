@@ -4,5 +4,5 @@
   * [[Import dávky přímo do Metachecku]]
 * [[Dávky]]
 * [[Editace metadat]]
-  *[[Hromadná úprava metadat stran]]
+  * [[Hromadná úprava metadat stran]]
 * [[Export zpracované dávky]]
