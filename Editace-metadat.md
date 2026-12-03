@@ -7,6 +7,8 @@ V levém sloupci jsou náhledy jednotlivých stran, které lze přepnout do podo
 
 <img width="757" alt="seznam" src="https://github.com/user-attachments/assets/5b918704-62e7-4c43-b72f-dc4e3755dec3" />
 
+
+### Důvěryhodnost automaticky detekovaných metadat
 Strana je v náhledech či seznamu označena barvou s nejnižší hodnotou důvěryhodnosti, kterou má některý z automaticky vyčtených údajů. Pokud tedy například číslo strany je vyčteno s důvěryhodností 95 % (zelená) a typ strany s důvěryhodnosti 65 % (červená), bude strana jako celek označena červeně. Defaultně počítá MetaCheck s údaji z typu strany a čísla strany, ale toto nastavení je možné konfigurovat podle preferencí uživatele konkrétní instance MetaChecku.
 
 <img width="597" height="525" alt="duveryhodnost" src="https://github.com/user-attachments/assets/f13a4fa8-6bc7-4bf8-9f60-11536b00a8ad" />
