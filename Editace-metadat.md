@@ -14,11 +14,13 @@ Strana je v náhledech či seznamu označena barvou s nejnižší hodnotou dův�
 <img width="597" height="525" alt="duveryhodnost" src="https://github.com/user-attachments/assets/f13a4fa8-6bc7-4bf8-9f60-11536b00a8ad" />
 
 
-Prostřední sloupec obsahuje formulář pro zobrazení a úpravy automaticky vytvořených metadat pro objekt, který uživatel označí v levé části. Pro strany obsahuje formulář tato pole: PID, index (pořadí strany v předloze), číslo strany, typ strany, pozice stránky, reprezentativní strana. Levý sloupec obsahuje popis pole, ve sloupci **Originál** je uveden údaj, který byl ze skenu strany automaticky extrahován, dále je zde uvedena důvěryhodnost automaticky vyčtených dat v procentech (která je také vyjádřena barevným podbarvením řádku) a uprostřed je část, kde může uživatel data upravovat. 
+Prostřední sloupec obsahuje formulář pro zobrazení a úpravy automaticky vytvořených metadat pro objekt, který uživatel označí v levé části. Pro strany obsahuje formulář tato pole: PID, index (pořadí strany v předloze), číslo strany, typ strany, pozice stránky, reprezentativní strana. Formulář obsahuje popis pole, ve sloupci **Originál** je uveden údaj, který byl ze skenu strany automaticky extrahován, dále je zde uvedena důvěryhodnost automaticky vyčtených dat v procentech (a barevným podbarvením řádku) a uprostřed je část, kde může uživatel data upravovat nebo úplně smazat, aby konkrétní pole zůstalo prázdné. 
 
 <img width="666" height="498" alt="formular" src="https://github.com/user-attachments/assets/6348755c-da8b-44b4-a074-50ae0b866684" />
 
 
-a v pravé části je k dispozici náhled aktuální strany. Pokud uživatel označí vyšší metadatovou úroveň než je strana, je možné do náhledu v pravé části připnout jakoukoliv stranu. Například titulní stranu, pokud uživatel potřebuje ověřit bibliografické údaje k titulu monografie (název, autor, datum vydání, nakladatel). 
+V pravé části editační obrazovky je k dispozici náhled aktuální strany. Pokud uživatel označí vyšší metadatovou úroveň než je strana (například titul - volume), v náhledu se nic nezobrazí, protože jde o model, který nemá žádný obrázek k dispozici. Do náhledu v pravé části je však možné připnout jakoukoliv stranu. Uživatel vybere v seznamu příslušnou stranu (například titulní stranu, pokud potřebuje ověřit bibliografické údaje k titulu monografie) a když pak vybere v seznamu titul monografie (model volume), zůstane připnutý náhled titulní strany.
 
+
+<img width="631" height="153" alt="nahled" src="https://github.com/user-attachments/assets/fd7f5696-3bb9-4d3f-8c3f-82636950fba2" />
 
