@@ -19,7 +19,7 @@ Prostřední sloupec obsahuje formulář pro zobrazení a úpravy automaticky vy
 <img width="666" height="498" alt="formular" src="https://github.com/user-attachments/assets/6348755c-da8b-44b4-a074-50ae0b866684" />
 
 
-V pravé části editační obrazovky je k dispozici náhled aktuální strany. Pokud uživatel označí vyšší metadatovou úroveň než je strana (například titul - volume), v náhledu se nic nezobrazí, protože jde o model, který nemá žádný obrázek k dispozici. Do náhledu v pravé části je však možné připnout jakoukoliv stranu. Uživatel vybere v seznamu příslušnou stranu (například titulní stranu, pokud potřebuje ověřit bibliografické údaje k titulu monografie) a když pak vybere v seznamu titul monografie (model volume), zůstane připnutý náhled titulní strany.
+V pravé části editační obrazovky je k dispozici náhled aktuální strany. Pokud uživatel označí vyšší metadatovou úroveň než je strana (například titul - volume), v náhledu se nic nezobrazí, protože jde o model, který nemá žádný obrázek k dispozici (mají ho jen strany). Do náhledu v pravé části je však možné připnout jakoukoliv stranu. Uživatel vybere v seznamu příslušnou stranu a tu připne (například titulní stranu, pokud potřebuje ověřit bibliografické údaje k titulu monografie) a když pak vybere v seznamu titul monografie (model volume), zůstane zobrazený náhled titulní strany.
 
 
 <img width="631" height="153" alt="nahled" src="https://github.com/user-attachments/assets/fd7f5696-3bb9-4d3f-8c3f-82636950fba2" />
