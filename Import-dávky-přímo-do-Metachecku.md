@@ -1,4 +1,4 @@
-Záložka Importy umožňuje uživateli nahrát data pro zpracování v nástroji Metakat a následně je upravit a uložit.
+Záložka _**Importy**_ umožňuje uživateli nahrát data pro zpracování v nástroji Metakat a následně je upravit a uložit. Uživatel vybere složku, v níž jsou data, která zamýšlí zpracovat.
 
 <img width="900" alt="import" src="https://github.com/user-attachments/assets/2e752847-4386-41d2-9bf5-98873631c1ec" />
 
