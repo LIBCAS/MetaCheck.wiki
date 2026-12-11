@@ -5,5 +5,4 @@
 Tato wiki slouží jako dokumentace pro práci s **uživatelským rozhraním** aplikace MetaCheck.
 Dokumentace pro instalaci a konfiguraci webového rozhraní a propojení na MetaCheckAPI je k dispozici na https://github.com/LIBCAS/MetaCheckClient/wiki.
 
-Technická dokumentace TDKNAV2026001 odevzdaná MK ČR 11. 12. 2026.
-[MetaCheck_technicka_dokumentace.pdf](https://github.com/user-attachments/files/36226820/MetaCheck_technicka_dokumentace.pdf)
+Technická dokumentace TDKNAV2026001 odevzdaná MK ČR 11. 12. 2026. [MetaCheck_technicka_dokumentace.pdf](https://github.com/user-attachments/files/36230160/MetaCheck_technicka_dokumentace.pdf)
